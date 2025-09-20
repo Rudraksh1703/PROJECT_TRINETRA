@@ -1,0 +1,1930 @@
+{
+  "session_id": "session_20250728_143120",
+  "start_time": "2025-07-28T14:31:20.908237",
+  "dataset": {
+    "day": 1,
+    "session": 1,
+    "difficulty_level": 1,
+    "generated_at": "2025-07-28T14:31:20.905185",
+    "categories": {
+      "emotion_detection": {
+        "complexity": 1.0,
+        "samples": [
+          {
+            "type": "emotion_detection",
+            "emotion": "angry",
+            "confidence": 0.8241891661952641,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.12094583097632
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "sad",
+            "confidence": 0.9266947712526089,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.633473856263045
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "happy",
+            "confidence": 0.8965464652775252,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.482732326387627
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "fearful",
+            "confidence": 0.804481978790196,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.02240989395098
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "surprised",
+            "confidence": 0.8944899619490502,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.47244980974525
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "surprised",
+            "confidence": 0.9479938500626922,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.73996925031346
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "angry",
+            "confidence": 0.8320597379789796,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.160298689894898
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "happy",
+            "confidence": 0.9069616683878401,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.5348083419392
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "happy",
+            "confidence": 0.823020471943683,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.115102359718414
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "happy",
+            "confidence": 0.8109731400278613,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.054865700139306
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "fearful",
+            "confidence": 0.8492849935438268,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.246424967719136
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "fearful",
+            "confidence": 0.8144240875985775,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.072120437992886
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "angry",
+            "confidence": 0.711035468963652,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.55517734481826
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "fearful",
+            "confidence": 0.9064850746573447,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.532425373286724
+          },
+          {
+            "type": "emotion_detection",
+            "emotion": "happy",
+            "confidence": 0.7730465755334417,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.865232877667209
+          }
+        ],
+        "expected_total_reward": 243.6084370608127
+      },
+      "object_recognition": {
+        "complexity": 1.0,
+        "samples": [
+          {
+            "type": "object_recognition",
+            "object": "cup",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "cup",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "phone",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "book",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "book",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "cup",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "book",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "chair",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "cup",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "laptop",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "phone",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          },
+          {
+            "type": "object_recognition",
+            "object": "cup",
+            "num_objects": 1,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.905185",
+            "session_id": "day_1_session_1",
+            "expected_reward": 17.0
+          }
+        ],
+        "expected_total_reward": 204.0
+      },
+      "voice_commands": {
+        "complexity": 1.0,
+        "samples": [
+          {
+            "type": "voice_commands",
+            "command": "goodbye",
+            "noise_level": 0.1730101580359686,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.134949209820157
+          },
+          {
+            "type": "voice_commands",
+            "command": "analyze",
+            "noise_level": 0.1841220652995299,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.07938967350235
+          },
+          {
+            "type": "voice_commands",
+            "command": "analyze",
+            "noise_level": 0.2466680213022582,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.76665989348871
+          },
+          {
+            "type": "voice_commands",
+            "command": "start",
+            "noise_level": 0.20111621703940563,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.99441891480297
+          },
+          {
+            "type": "voice_commands",
+            "command": "help",
+            "noise_level": 0.25467747474562175,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.72661262627189
+          },
+          {
+            "type": "voice_commands",
+            "command": "analyze",
+            "noise_level": 0.26198915427744823,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.690054228612759
+          },
+          {
+            "type": "voice_commands",
+            "command": "start",
+            "noise_level": 0.22154406640408636,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.892279667979569
+          },
+          {
+            "type": "voice_commands",
+            "command": "help",
+            "noise_level": 0.12350808343553571,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.38245958282232
+          },
+          {
+            "type": "voice_commands",
+            "command": "stop",
+            "noise_level": 0.10226558951183805,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.488672052440812
+          },
+          {
+            "type": "voice_commands",
+            "command": "start",
+            "noise_level": 0.19533925713106112,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.023303714344692
+          },
+          {
+            "type": "voice_commands",
+            "command": "stop",
+            "noise_level": 0.10126931178716828,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.493653441064158
+          },
+          {
+            "type": "voice_commands",
+            "command": "stop",
+            "noise_level": 0.17234210908885256,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.13828945455574
+          },
+          {
+            "type": "voice_commands",
+            "command": "analyze",
+            "noise_level": 0.26643527658363086,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.667823617081845
+          },
+          {
+            "type": "voice_commands",
+            "command": "analyze",
+            "noise_level": 0.10407126609935641,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.47964366950322
+          },
+          {
+            "type": "voice_commands",
+            "command": "hello",
+            "noise_level": 0.27765748862239026,
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.906191",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.61171255688805
+          }
+        ],
+        "expected_total_reward": 240.56992230317923
+      },
+      "performance_analysis": {
+        "complexity": 1.0,
+        "samples": [
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.909125885963126
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.4197402824539
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.567919103723316
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.318399289360237
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.327949689904921
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.609712133294623
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.482647365516266
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.29012514042667
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.40100617447074
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.576030385524295
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 14.945066007634445
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.204747289915762
+          },
+          {
+            "type": "performance_analysis",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.039295635255598
+          }
+        ],
+        "expected_total_reward": 205.0917643834439
+      },
+      "recommendations": {
+        "complexity": 1.0,
+        "samples": [
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.544849355736265
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.13128064030521
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.234343170996977
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.566372821332266
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.234377017421577
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.315625507910354
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 14.596348933138724
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.237283443105415
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.15651711375449
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.472229116902675
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.308816725453052
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 14.832502891677981
+          },
+          {
+            "type": "recommendations",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.365340358890302
+          }
+        ],
+        "expected_total_reward": 203.9958870966253
+      },
+      "ai_chat": {
+        "complexity": 1.0,
+        "samples": [
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.096464947731858
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.60497684104524
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.982026631980304
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.40413770369507
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.38477664959974
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.158359454296313
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.105983231024883
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.700072853336607
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 14.642272573645787
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 14.789943272093016
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.564047208062817
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 16.805377350190767
+          },
+          {
+            "type": "ai_chat",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.907228",
+            "session_id": "day_1_session_1",
+            "expected_reward": 15.563618351601978
+          }
+        ],
+        "expected_total_reward": 205.80205706830435
+      },
+      "math_solving": {
+        "complexity": 1.0,
+        "samples": [
+          {
+            "type": "math_solving",
+            "problem": "31 - 91",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "41 + 49",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "39 / 9",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.3
+          },
+          {
+            "type": "math_solving",
+            "problem": "33 - 78",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "63 / 2",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.3
+          },
+          {
+            "type": "math_solving",
+            "problem": "23 * 40",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "53 - 61",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "56 + 2",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.3
+          },
+          {
+            "type": "math_solving",
+            "problem": "76 - 46",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "84 / 86",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "2 / 48",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.3
+          },
+          {
+            "type": "math_solving",
+            "problem": "72 * 91",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "78 * 99",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "60 + 37",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "85 / 21",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "47 / 31",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          },
+          {
+            "type": "math_solving",
+            "problem": "80 - 17",
+            "complexity": 1.0,
+            "timestamp": "2025-07-28T14:31:20.908237",
+            "session_id": "day_1_session_1",
+            "expected_reward": 12.35
+          }
+        ],
+        "expected_total_reward": 209.74999999999994
+      }
+    },
+    "total_samples": 98,
+    "total_expected_reward": 1512.8180679123652
+  },
+  "interactions": [
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.9643005838741849,
+      "response_time": 0.5651699887931149,
+      "complexity": 1.0,
+      "expected_reward": 16.12094583097632,
+      "actual_reward": 19.2860116774837,
+      "timestamp": "2025-07-28T14:31:21.039965"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.9770669668478618,
+      "response_time": 1.5608827255285187,
+      "complexity": 1.0,
+      "expected_reward": 16.633473856263045,
+      "actual_reward": 19.541339336957236,
+      "timestamp": "2025-07-28T14:31:21.305072"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.5388945056634254,
+      "response_time": 1.2959812497646386,
+      "complexity": 1.0,
+      "expected_reward": 16.482732326387627,
+      "actual_reward": 10.777890113268509,
+      "timestamp": "2025-07-28T14:31:21.598676"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.6037716221108644,
+      "response_time": 1.4063366479845947,
+      "complexity": 1.0,
+      "expected_reward": 16.02240989395098,
+      "actual_reward": 12.07543244221729,
+      "timestamp": "2025-07-28T14:31:22.080406"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.6805125826331414,
+      "response_time": 1.7454723389858329,
+      "complexity": 1.0,
+      "expected_reward": 16.47244980974525,
+      "actual_reward": 13.610251652662829,
+      "timestamp": "2025-07-28T14:31:22.250247"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.9453010776978396,
+      "response_time": 0.5339651897172623,
+      "complexity": 1.0,
+      "expected_reward": 16.73996925031346,
+      "actual_reward": 18.90602155395679,
+      "timestamp": "2025-07-28T14:31:22.500363"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.5830546974588664,
+      "response_time": 1.6845745889855985,
+      "complexity": 1.0,
+      "expected_reward": 16.160298689894898,
+      "actual_reward": 11.661093949177328,
+      "timestamp": "2025-07-28T14:31:22.735739"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 1.2696085604805125,
+      "complexity": 1.0,
+      "expected_reward": 16.5348083419392,
+      "actual_reward": 21.096226287666777,
+      "timestamp": "2025-07-28T14:31:23.171434"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.8380496275385525,
+      "response_time": 1.6766987771235395,
+      "complexity": 1.0,
+      "expected_reward": 16.115102359718414,
+      "actual_reward": 16.76099255077105,
+      "timestamp": "2025-07-28T14:31:23.406257"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.7786663068283605,
+      "response_time": 0.9058822800480525,
+      "complexity": 1.0,
+      "expected_reward": 16.054865700139306,
+      "actual_reward": 15.573326136567209,
+      "timestamp": "2025-07-28T14:31:23.627109"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.9437114214532969,
+      "response_time": 0.6185019727011063,
+      "complexity": 1.0,
+      "expected_reward": 16.246424967719136,
+      "actual_reward": 18.874228429065937,
+      "timestamp": "2025-07-28T14:31:23.830638"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 0.8964446612112759,
+      "complexity": 1.0,
+      "expected_reward": 16.072120437992886,
+      "actual_reward": 20.05271169094628,
+      "timestamp": "2025-07-28T14:31:24.344858"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.6031196021654581,
+      "response_time": 0.5735905630758641,
+      "complexity": 1.0,
+      "expected_reward": 15.55517734481826,
+      "actual_reward": 12.062392043309163,
+      "timestamp": "2025-07-28T14:31:24.529454"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 1.724638920931393,
+      "complexity": 1.0,
+      "expected_reward": 16.532425373286724,
+      "actual_reward": 20.56805978460691,
+      "timestamp": "2025-07-28T14:31:24.890353"
+    },
+    {
+      "type": "emotion_detection",
+      "success": true,
+      "satisfaction": 0.6499661578593636,
+      "response_time": 1.4974341532219801,
+      "complexity": 1.0,
+      "expected_reward": 15.865232877667209,
+      "actual_reward": 12.999323157187273,
+      "timestamp": "2025-07-28T14:31:25.184016"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.6297760224135365,
+      "response_time": 0.8723511712038017,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 12.59552044827073,
+      "timestamp": "2025-07-28T14:31:25.634034"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.5929313388066524,
+      "response_time": 1.1595574454918645,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 11.858626776133047,
+      "timestamp": "2025-07-28T14:31:26.131488"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 0.90016918031118,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 21.964722395516016,
+      "timestamp": "2025-07-28T14:31:26.334324"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 1.4035044824218168,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 20.42842458317051,
+      "timestamp": "2025-07-28T14:31:26.551435"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.8215261559920906,
+      "response_time": 1.8242426561005987,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 16.430523119841812,
+      "timestamp": "2025-07-28T14:31:26.956989"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.7088240508825041,
+      "response_time": 0.8352735093026498,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 14.176481017650083,
+      "timestamp": "2025-07-28T14:31:27.284653"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.7120230102700766,
+      "response_time": 1.833617367410039,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 14.240460205401533,
+      "timestamp": "2025-07-28T14:31:27.720221"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.9867814785072222,
+      "response_time": 1.890901432899156,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 19.735629570144443,
+      "timestamp": "2025-07-28T14:31:28.172191"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.5843759032862683,
+      "response_time": 1.2999857871197578,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 11.687518065725365,
+      "timestamp": "2025-07-28T14:31:28.561876"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 0.6049986793356161,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 20.870063904005168,
+      "timestamp": "2025-07-28T14:31:28.812753"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.8602576875598095,
+      "response_time": 1.099778459929047,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 17.20515375119619,
+      "timestamp": "2025-07-28T14:31:28.952025"
+    },
+    {
+      "type": "object_recognition",
+      "success": true,
+      "satisfaction": 0.6252867600687845,
+      "response_time": 1.8350906331312435,
+      "complexity": 1.0,
+      "expected_reward": 17.0,
+      "actual_reward": 12.505735201375689,
+      "timestamp": "2025-07-28T14:31:29.090553"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.7906440951674141,
+      "response_time": 0.8311390388067699,
+      "complexity": 1.0,
+      "expected_reward": 16.134949209820157,
+      "actual_reward": 15.81288190334828,
+      "timestamp": "2025-07-28T14:31:29.340817"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.9892242810716285,
+      "response_time": 1.8667823844960025,
+      "complexity": 1.0,
+      "expected_reward": 16.07938967350235,
+      "actual_reward": 19.78448562143257,
+      "timestamp": "2025-07-28T14:31:29.571013"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.6956992685920532,
+      "response_time": 0.599485760654046,
+      "complexity": 1.0,
+      "expected_reward": 15.76665989348871,
+      "actual_reward": 13.913985371841065,
+      "timestamp": "2025-07-28T14:31:29.852333"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.6273382695129526,
+      "response_time": 0.8336243427699723,
+      "complexity": 1.0,
+      "expected_reward": 15.99441891480297,
+      "actual_reward": 12.54676539025905,
+      "timestamp": "2025-07-28T14:31:30.257322"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.5917888420457296,
+      "response_time": 0.8234673151096228,
+      "complexity": 1.0,
+      "expected_reward": 15.72661262627189,
+      "actual_reward": 11.83577684091459,
+      "timestamp": "2025-07-28T14:31:30.366509"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.7875713542808873,
+      "response_time": 1.9334183124376492,
+      "complexity": 1.0,
+      "expected_reward": 15.690054228612759,
+      "actual_reward": 15.751427085617745,
+      "timestamp": "2025-07-28T14:31:30.646905"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.7891625883340934,
+      "response_time": 1.1903248933042125,
+      "complexity": 1.0,
+      "expected_reward": 15.892279667979569,
+      "actual_reward": 15.783251766681868,
+      "timestamp": "2025-07-28T14:31:30.802190"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.7738594651116546,
+      "response_time": 0.5149265983448528,
+      "complexity": 1.0,
+      "expected_reward": 16.38245958282232,
+      "actual_reward": 15.477189302233091,
+      "timestamp": "2025-07-28T14:31:31.192362"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.7215474081986265,
+      "response_time": 0.8730459624520962,
+      "complexity": 1.0,
+      "expected_reward": 16.488672052440812,
+      "actual_reward": 14.43094816397253,
+      "timestamp": "2025-07-28T14:31:31.412546"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.8712793046913034,
+      "response_time": 1.8443830088526352,
+      "complexity": 1.0,
+      "expected_reward": 16.023303714344692,
+      "actual_reward": 17.42558609382607,
+      "timestamp": "2025-07-28T14:31:31.819254"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.7440506440503799,
+      "response_time": 1.024155465744149,
+      "complexity": 1.0,
+      "expected_reward": 16.493653441064158,
+      "actual_reward": 14.881012881007598,
+      "timestamp": "2025-07-28T14:31:32.282793"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.9909066903559303,
+      "response_time": 1.964904408054855,
+      "complexity": 1.0,
+      "expected_reward": 16.13828945455574,
+      "actual_reward": 19.818133807118606,
+      "timestamp": "2025-07-28T14:31:32.692737"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.538220389766338,
+      "response_time": 1.1443638940961065,
+      "complexity": 1.0,
+      "expected_reward": 15.667823617081845,
+      "actual_reward": 10.76440779532676,
+      "timestamp": "2025-07-28T14:31:33.113580"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 1.503568779919585,
+      "complexity": 1.0,
+      "expected_reward": 16.47964366950322,
+      "actual_reward": 20.65384355125091,
+      "timestamp": "2025-07-28T14:31:33.345568"
+    },
+    {
+      "type": "voice_commands",
+      "success": true,
+      "satisfaction": 0.6919767226771033,
+      "response_time": 1.5750732816390407,
+      "complexity": 1.0,
+      "expected_reward": 15.61171255688805,
+      "actual_reward": 13.839534453542067,
+      "timestamp": "2025-07-28T14:31:33.766243"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.901998851071881,
+      "response_time": 1.3774540037670924,
+      "complexity": 1.0,
+      "expected_reward": 15.909125885963126,
+      "actual_reward": 18.039977021437622,
+      "timestamp": "2025-07-28T14:31:34.140858"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.8737584213036158,
+      "response_time": 1.2507862372221759,
+      "complexity": 1.0,
+      "expected_reward": 15.4197402824539,
+      "actual_reward": 17.475168426072315,
+      "timestamp": "2025-07-28T14:31:34.342156"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.9763358493707779,
+      "response_time": 1.8160555578948392,
+      "complexity": 1.0,
+      "expected_reward": 15.567919103723316,
+      "actual_reward": 19.526716987415558,
+      "timestamp": "2025-07-28T14:31:34.667503"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 1.4556377962301308,
+      "complexity": 1.0,
+      "expected_reward": 16.318399289360237,
+      "actual_reward": 21.089425272934943,
+      "timestamp": "2025-07-28T14:31:34.870307"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.9291051012253325,
+      "response_time": 1.9954482810468495,
+      "complexity": 1.0,
+      "expected_reward": 15.327949689904921,
+      "actual_reward": 18.58210202450665,
+      "timestamp": "2025-07-28T14:31:35.276293"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.6895012902772752,
+      "response_time": 1.2781335286292257,
+      "complexity": 1.0,
+      "expected_reward": 15.609712133294623,
+      "actual_reward": 13.790025805545506,
+      "timestamp": "2025-07-28T14:31:35.699791"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.972715560349258,
+      "response_time": 0.9834749481242471,
+      "complexity": 1.0,
+      "expected_reward": 15.482647365516266,
+      "actual_reward": 19.45431120698516,
+      "timestamp": "2025-07-28T14:31:35.872150"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.8856029942234349,
+      "response_time": 1.537416338209419,
+      "complexity": 1.0,
+      "expected_reward": 16.29012514042667,
+      "actual_reward": 17.712059884468697,
+      "timestamp": "2025-07-28T14:31:36.338410"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.8675791423463893,
+      "response_time": 1.648188440637348,
+      "complexity": 1.0,
+      "expected_reward": 16.40100617447074,
+      "actual_reward": 17.351582846927787,
+      "timestamp": "2025-07-28T14:31:36.572399"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.5697949016210353,
+      "response_time": 1.0084083696740134,
+      "complexity": 1.0,
+      "expected_reward": 16.576030385524295,
+      "actual_reward": 11.395898032420705,
+      "timestamp": "2025-07-28T14:31:36.697772"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.8075342075094977,
+      "response_time": 0.6243631428913421,
+      "complexity": 1.0,
+      "expected_reward": 14.945066007634445,
+      "actual_reward": 16.150684150189953,
+      "timestamp": "2025-07-28T14:31:36.978678"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.9211743905807028,
+      "response_time": 1.4675256043062102,
+      "complexity": 1.0,
+      "expected_reward": 16.204747289915762,
+      "actual_reward": 18.423487811614056,
+      "timestamp": "2025-07-28T14:31:37.364379"
+    },
+    {
+      "type": "performance_analysis",
+      "success": true,
+      "satisfaction": 0.9166132266616721,
+      "response_time": 1.629376830246162,
+      "complexity": 1.0,
+      "expected_reward": 15.039295635255598,
+      "actual_reward": 18.33226453323344,
+      "timestamp": "2025-07-28T14:31:37.549976"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.9573162382370658,
+      "response_time": 0.9546185821361937,
+      "complexity": 1.0,
+      "expected_reward": 16.544849355736265,
+      "actual_reward": 19.146324764741316,
+      "timestamp": "2025-07-28T14:31:37.908076"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.5760321761226158,
+      "response_time": 1.6317789104185259,
+      "complexity": 1.0,
+      "expected_reward": 15.13128064030521,
+      "actual_reward": 11.520643522452316,
+      "timestamp": "2025-07-28T14:31:38.064711"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.9251568677769901,
+      "response_time": 1.9603039562791544,
+      "complexity": 1.0,
+      "expected_reward": 15.234343170996977,
+      "actual_reward": 18.503137355539803,
+      "timestamp": "2025-07-28T14:31:38.421951"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 0.609436651353956,
+      "complexity": 1.0,
+      "expected_reward": 16.566372821332266,
+      "actual_reward": 20.17059265742168,
+      "timestamp": "2025-07-28T14:31:38.705053"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.5586345437681326,
+      "response_time": 1.5338750695609142,
+      "complexity": 1.0,
+      "expected_reward": 15.234377017421577,
+      "actual_reward": 11.172690875362653,
+      "timestamp": "2025-07-28T14:31:39.202472"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.6772402855979068,
+      "response_time": 1.2509903126904982,
+      "complexity": 1.0,
+      "expected_reward": 16.315625507910354,
+      "actual_reward": 13.544805711958137,
+      "timestamp": "2025-07-28T14:31:39.543632"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.6326956850826619,
+      "response_time": 1.6468887210242735,
+      "complexity": 1.0,
+      "expected_reward": 14.596348933138724,
+      "actual_reward": 12.65391370165324,
+      "timestamp": "2025-07-28T14:31:39.713459"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.7928891736659543,
+      "response_time": 1.1151512760768763,
+      "complexity": 1.0,
+      "expected_reward": 15.237283443105415,
+      "actual_reward": 15.857783473319087,
+      "timestamp": "2025-07-28T14:31:40.212977"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.7273699345185827,
+      "response_time": 0.5086867538626427,
+      "complexity": 1.0,
+      "expected_reward": 16.15651711375449,
+      "actual_reward": 14.547398690371654,
+      "timestamp": "2025-07-28T14:31:40.634083"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.7726878344577057,
+      "response_time": 1.0722542559093107,
+      "complexity": 1.0,
+      "expected_reward": 16.472229116902675,
+      "actual_reward": 15.453756689154114,
+      "timestamp": "2025-07-28T14:31:41.036830"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 1.6396623938624548,
+      "complexity": 1.0,
+      "expected_reward": 16.308816725453052,
+      "actual_reward": 20.136947079076393,
+      "timestamp": "2025-07-28T14:31:41.333000"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.7969791329429656,
+      "response_time": 0.5213296807445438,
+      "complexity": 1.0,
+      "expected_reward": 14.832502891677981,
+      "actual_reward": 15.939582658859312,
+      "timestamp": "2025-07-28T14:31:41.566799"
+    },
+    {
+      "type": "recommendations",
+      "success": true,
+      "satisfaction": 0.8672615211249628,
+      "response_time": 0.7578581997406553,
+      "complexity": 1.0,
+      "expected_reward": 15.365340358890302,
+      "actual_reward": 17.345230422499256,
+      "timestamp": "2025-07-28T14:31:41.722085"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.5320471871512352,
+      "response_time": 0.5961112542726261,
+      "complexity": 1.0,
+      "expected_reward": 15.096464947731858,
+      "actual_reward": 10.640943743024705,
+      "timestamp": "2025-07-28T14:31:42.236946"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.7112202235634784,
+      "response_time": 1.344312488961185,
+      "complexity": 1.0,
+      "expected_reward": 15.60497684104524,
+      "actual_reward": 14.224404471269567,
+      "timestamp": "2025-07-28T14:31:42.747111"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.5659990041655323,
+      "response_time": 1.1128393505011343,
+      "complexity": 1.0,
+      "expected_reward": 15.982026631980304,
+      "actual_reward": 11.319980083310645,
+      "timestamp": "2025-07-28T14:31:43.228395"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.6841352435423678,
+      "response_time": 0.9581164273568953,
+      "complexity": 1.0,
+      "expected_reward": 16.40413770369507,
+      "actual_reward": 13.682704870847356,
+      "timestamp": "2025-07-28T14:31:43.369173"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.8693156075656141,
+      "response_time": 1.9825579086931613,
+      "complexity": 1.0,
+      "expected_reward": 16.38477664959974,
+      "actual_reward": 17.386312151312282,
+      "timestamp": "2025-07-28T14:31:43.650847"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.8889951879624993,
+      "response_time": 0.8159004500892102,
+      "complexity": 1.0,
+      "expected_reward": 15.158359454296313,
+      "actual_reward": 17.779903759249986,
+      "timestamp": "2025-07-28T14:31:43.901279"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.6841911896317907,
+      "response_time": 1.399361751895888,
+      "complexity": 1.0,
+      "expected_reward": 16.105983231024883,
+      "actual_reward": 13.683823792635815,
+      "timestamp": "2025-07-28T14:31:44.180977"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.7582544741877479,
+      "response_time": 0.9071451817795871,
+      "complexity": 1.0,
+      "expected_reward": 16.700072853336607,
+      "actual_reward": 15.165089483754958,
+      "timestamp": "2025-07-28T14:31:44.399081"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.6167768813544852,
+      "response_time": 0.8024042805272784,
+      "complexity": 1.0,
+      "expected_reward": 14.642272573645787,
+      "actual_reward": 12.335537627089703,
+      "timestamp": "2025-07-28T14:31:44.694381"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.679530956242443,
+      "response_time": 0.8196055173107515,
+      "complexity": 1.0,
+      "expected_reward": 14.789943272093016,
+      "actual_reward": 13.59061912484886,
+      "timestamp": "2025-07-28T14:31:45.177015"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 1.0,
+      "response_time": 1.4807684395315217,
+      "complexity": 1.0,
+      "expected_reward": 16.564047208062817,
+      "actual_reward": 20.619215402859314,
+      "timestamp": "2025-07-28T14:31:45.645773"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.8698247541894328,
+      "response_time": 1.1039292095351163,
+      "complexity": 1.0,
+      "expected_reward": 16.805377350190767,
+      "actual_reward": 17.396495083788658,
+      "timestamp": "2025-07-28T14:31:46.082115"
+    },
+    {
+      "type": "ai_chat",
+      "success": true,
+      "satisfaction": 0.9992939356108457,
+      "response_time": 1.839449529383281,
+      "complexity": 1.0,
+      "expected_reward": 15.563618351601978,
+      "actual_reward": 19.985878712216913,
+      "timestamp": "2025-07-28T14:31:46.267575"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.5273335640781329,
+      "response_time": 1.5292012986551062,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 10.54667128156266,
+      "timestamp": "2025-07-28T14:31:46.475053"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.5130821863537293,
+      "response_time": 1.3752047964987186,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 10.261643727074585,
+      "timestamp": "2025-07-28T14:31:46.628778"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.5633020844163766,
+      "response_time": 1.1445152095053202,
+      "complexity": 1.0,
+      "expected_reward": 12.3,
+      "actual_reward": 11.266041688327533,
+      "timestamp": "2025-07-28T14:31:47.048982"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.428095878284987,
+      "response_time": 1.1839425225854376,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 8.56191756569974,
+      "timestamp": "2025-07-28T14:31:47.420951"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.6786347906831175,
+      "response_time": 1.7623533393203474,
+      "complexity": 1.0,
+      "expected_reward": 12.3,
+      "actual_reward": 13.57269581366235,
+      "timestamp": "2025-07-28T14:31:47.856492"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.5466970560257681,
+      "response_time": 1.728144879191995,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 10.933941120515362,
+      "timestamp": "2025-07-28T14:31:48.245911"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.6824431667226507,
+      "response_time": 1.3351148693699249,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 13.648863334453013,
+      "timestamp": "2025-07-28T14:31:48.743377"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.48652298095155827,
+      "response_time": 1.905917393002082,
+      "complexity": 1.0,
+      "expected_reward": 12.3,
+      "actual_reward": 9.730459619031166,
+      "timestamp": "2025-07-28T14:31:49.194426"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.57977977868305,
+      "response_time": 0.6983241649551621,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 11.595595573660999,
+      "timestamp": "2025-07-28T14:31:49.566415"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.4088654813946918,
+      "response_time": 0.9653676735195367,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 8.177309627893836,
+      "timestamp": "2025-07-28T14:31:49.988506"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.7087096597552307,
+      "response_time": 0.7454384752192432,
+      "complexity": 1.0,
+      "expected_reward": 12.3,
+      "actual_reward": 14.174193195104614,
+      "timestamp": "2025-07-28T14:31:50.467212"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.7073293774526193,
+      "response_time": 1.7658976811059697,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 14.146587549052384,
+      "timestamp": "2025-07-28T14:31:50.808753"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.4272785898931071,
+      "response_time": 0.6549376483816967,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 8.545571797862141,
+      "timestamp": "2025-07-28T14:31:51.075632"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.6932815029790091,
+      "response_time": 1.3054404359974419,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 13.865630059580182,
+      "timestamp": "2025-07-28T14:31:51.508387"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.8275998402143294,
+      "response_time": 0.7733192304221935,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 16.55199680428659,
+      "timestamp": "2025-07-28T14:31:51.899016"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.5541057992233223,
+      "response_time": 1.5273960594204206,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 11.082115984466444,
+      "timestamp": "2025-07-28T14:31:52.194221"
+    },
+    {
+      "type": "math_solving",
+      "success": true,
+      "satisfaction": 0.488351198977771,
+      "response_time": 1.9480098688598304,
+      "complexity": 1.0,
+      "expected_reward": 12.35,
+      "actual_reward": 9.76702397955542,
+      "timestamp": "2025-07-28T14:31:52.488734"
+    }
+  ],
+  "rewards": [
+    19.2860116774837,
+    19.541339336957236,
+    10.777890113268509,
+    12.07543244221729,
+    13.610251652662829,
+    18.90602155395679,
+    11.661093949177328,
+    21.096226287666777,
+    16.76099255077105,
+    15.573326136567209,
+    18.874228429065937,
+    20.05271169094628,
+    12.062392043309163,
+    20.56805978460691,
+    12.999323157187273,
+    12.59552044827073,
+    11.858626776133047,
+    21.964722395516016,
+    20.42842458317051,
+    16.430523119841812,
+    14.176481017650083,
+    14.240460205401533,
+    19.735629570144443,
+    11.687518065725365,
+    20.870063904005168,
+    17.20515375119619,
+    12.505735201375689,
+    15.81288190334828,
+    19.78448562143257,
+    13.913985371841065,
+    12.54676539025905,
+    11.83577684091459,
+    15.751427085617745,
+    15.783251766681868,
+    15.477189302233091,
+    14.43094816397253,
+    17.42558609382607,
+    14.881012881007598,
+    19.818133807118606,
+    10.76440779532676,
+    20.65384355125091,
+    13.839534453542067,
+    18.039977021437622,
+    17.475168426072315,
+    19.526716987415558,
+    21.089425272934943,
+    18.58210202450665,
+    13.790025805545506,
+    19.45431120698516,
+    17.712059884468697,
+    17.351582846927787,
+    11.395898032420705,
+    16.150684150189953,
+    18.423487811614056,
+    18.33226453323344,
+    19.146324764741316,
+    11.520643522452316,
+    18.503137355539803,
+    20.17059265742168,
+    11.172690875362653,
+    13.544805711958137,
+    12.65391370165324,
+    15.857783473319087,
+    14.547398690371654,
+    15.453756689154114,
+    20.136947079076393,
+    15.939582658859312,
+    17.345230422499256,
+    10.640943743024705,
+    14.224404471269567,
+    11.319980083310645,
+    13.682704870847356,
+    17.386312151312282,
+    17.779903759249986,
+    13.683823792635815,
+    15.165089483754958,
+    12.335537627089703,
+    13.59061912484886,
+    20.619215402859314,
+    17.396495083788658,
+    19.985878712216913,
+    10.54667128156266,
+    10.261643727074585,
+    11.266041688327533,
+    8.56191756569974,
+    13.57269581366235,
+    10.933941120515362,
+    13.648863334453013,
+    9.730459619031166,
+    11.595595573660999,
+    8.177309627893836,
+    14.174193195104614,
+    14.146587549052384,
+    8.545571797862141,
+    13.865630059580182,
+    16.55199680428659,
+    11.082115984466444,
+    9.76702397955542
+  ],
+  "performance_metrics": {},
+  "end_time": "2025-07-28T14:31:52.489755",
+  "duration": 31.585570335388184,
+  "total_rewards": 1497.8190685068064,
+  "avg_reward": 15.28386804598782
+}

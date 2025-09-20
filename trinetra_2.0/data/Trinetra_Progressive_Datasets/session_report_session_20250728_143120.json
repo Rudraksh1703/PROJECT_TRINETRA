@@ -1,0 +1,66 @@
+{
+  "session_summary": {
+    "session_id": "session_20250728_143120",
+    "start_time": "2025-07-28T14:31:20.908237",
+    "end_time": "2025-07-28T14:31:52.489755",
+    "duration_hours": 0.008773769537607829,
+    "total_samples": 98,
+    "total_rewards": 1497.8190685068064,
+    "average_reward": 15.28386804598782
+  },
+  "category_performance": {
+    "emotion_detection": {
+      "count": 15,
+      "total_reward": 243.84530080584423,
+      "success_rate": 1.0,
+      "avg_complexity": 1.0,
+      "avg_reward": 16.256353387056283
+    },
+    "object_recognition": {
+      "count": 12,
+      "total_reward": 193.69885903843058,
+      "success_rate": 1.0,
+      "avg_complexity": 1.0,
+      "avg_reward": 16.141571586535882
+    },
+    "voice_commands": {
+      "count": 15,
+      "total_reward": 232.71923002837278,
+      "success_rate": 1.0,
+      "avg_complexity": 1.0,
+      "avg_reward": 15.514615335224851
+    },
+    "performance_analysis": {
+      "count": 13,
+      "total_reward": 227.32370400375243,
+      "success_rate": 1.0,
+      "avg_complexity": 1.0,
+      "avg_reward": 17.486438769519417
+    },
+    "recommendations": {
+      "count": 13,
+      "total_reward": 205.99280760240896,
+      "success_rate": 1.0,
+      "avg_complexity": 1.0,
+      "avg_reward": 15.845600584800689
+    },
+    "ai_chat": {
+      "count": 13,
+      "total_reward": 197.81090830620877,
+      "success_rate": 1.0,
+      "avg_complexity": 1.0,
+      "avg_reward": 15.216223715862213
+    },
+    "math_solving": {
+      "count": 17,
+      "total_reward": 196.42825872178904,
+      "success_rate": 1.0,
+      "avg_complexity": 1.0,
+      "avg_reward": 11.554603454222885
+    }
+  },
+  "learning_improvements": {},
+  "recommendations": [
+    "Excellent performance! Consider increasing difficulty faster"
+  ]
+}

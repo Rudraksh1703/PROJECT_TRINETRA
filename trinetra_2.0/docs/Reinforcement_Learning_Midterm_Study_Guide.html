@@ -1,0 +1,1148 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Reinforcement Learning Midterm Study Guide</title>
+        
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 2cm;
+            font-size: 12px;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            page-break-after: avoid;
+        }
+        h2 {
+            color: #34495e;
+            border-bottom: 2px solid #bdc3c7;
+            padding-bottom: 5px;
+            page-break-after: avoid;
+        }
+        h3 {
+            color: #7f8c8d;
+            page-break-after: avoid;
+        }
+        h4 {
+            color: #95a5a6;
+            page-break-after: avoid;
+        }
+        code {
+            background-color: #f8f9fa;
+            padding: 2px 4px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+        pre {
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-left: 4px solid #3498db;
+            overflow-x: auto;
+        }
+        blockquote {
+            border-left: 4px solid #bdc3c7;
+            padding-left: 15px;
+            margin-left: 0;
+            color: #7f8c8d;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        .question {
+            background-color: #e8f4fd;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #3498db;
+        }
+        .answer {
+            background-color: #f0f8f0;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #27ae60;
+        }
+        .mcq {
+            background-color: #fff3cd;
+            padding: 10px;
+            margin: 10px 0;
+            border-left: 4px solid #ffc107;
+        }
+        .tips {
+            background-color: #d1ecf1;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            border-left: 4px solid #17a2b8;
+        }
+        .applications {
+            background-color: #d4edda;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+        }
+        @media print {
+            body {
+                margin: 1cm;
+                font-size: 11px;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            h1, h2, h3, h4 {
+                page-break-after: avoid;
+            }
+        }
+        .toc {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .toc ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .toc li {
+            margin: 5px 0;
+        }
+        .toc a {
+            text-decoration: none;
+            color: #2c3e50;
+        }
+        .toc a:hover {
+            color: #3498db;
+        }
+    </style>
+    
+    </head>
+    <body>
+        <div class="toc">
+            <h2>Table of Contents</h2>
+            <ul>
+                <li><a href="#1-introduction-to-reinforcement-learning">1. Introduction to Reinforcement Learning</a></li>
+                <li><a href="#2-basic-rl-setupframework">2. Basic RL Setup/Framework</a></li>
+                <li><a href="#3-mathematical-formulation---mdps">3. Mathematical Formulation - MDPs</a></li>
+                <li><a href="#4-value-functions-and-policy">4. Value Functions and Policy</a></li>
+                <li><a href="#5-solving-mdps-using-dynamic-programming">5. Solving MDPs using Dynamic Programming</a></li>
+                <li><a href="#6-deep-q-learning">6. Deep Q-Learning</a></li>
+                <li><a href="#7-policy-gradient-methods">7. Policy Gradient Methods</a></li>
+                <li><a href="#8-actor-critic-algorithms">8. Actor-Critic Algorithms</a></li>
+                <li><a href="#9-graph-convolutional-neural-networks">9. Graph Convolutional Neural Networks</a></li>
+                <li><a href="#10-practice-questions">10. Practice Questions</a></li>
+            </ul>
+        </div>
+        <h1>Reinforcement Learning Midterm Exam Study Guide</h1>
+<h2>Table of Contents</h2>
+<ol>
+<li><a href="#1-introduction-to-reinforcement-learning">Introduction to Reinforcement Learning</a></li>
+<li><a href="#2-basic-rl-setupframework">Basic RL Setup/Framework</a></li>
+<li><a href="#3-mathematical-formulation---mdps">Mathematical Formulation - MDPs</a></li>
+<li><a href="#4-value-functions-and-policy">Value Functions and Policy</a></li>
+<li><a href="#5-solving-mdps-using-dynamic-programming">Solving MDPs using Dynamic Programming</a></li>
+<li><a href="#6-deep-q-learning">Deep Q-Learning</a></li>
+<li><a href="#7-policy-gradient-methods">Policy Gradient Methods</a></li>
+<li><a href="#8-actor-critic-algorithms">Actor-Critic Algorithms</a></li>
+<li><a href="#9-graph-convolutional-neural-networks">Graph Convolutional Neural Networks</a></li>
+<li><a href="#10-practice-questions">Practice Questions</a></li>
+</ol>
+<hr />
+<h2>1. Introduction to Reinforcement Learning</h2>
+<h3>Learning Paradigms</h3>
+<p><strong>Supervised Learning:</strong>
+- <strong>Definition:</strong> Learning from labeled examples (input-output pairs)
+- <strong>Example:</strong> Image classification, spam detection
+- <strong>Real-life Application:</strong> Email spam filters, facial recognition systems</p>
+<p><strong>Unsupervised Learning:</strong>
+- <strong>Definition:</strong> Finding patterns in data without labels
+- <strong>Example:</strong> Clustering, dimensionality reduction
+- <strong>Real-life Application:</strong> Customer segmentation, recommendation systems</p>
+<p><strong>Reinforcement Learning:</strong>
+- <strong>Definition:</strong> Learning through interaction with environment to maximize cumulative reward
+- <strong>Key Characteristics:</strong> Trial and error, delayed rewards, exploration vs exploitation
+- <strong>Real-life Applications:</strong> Game playing (AlphaGo, Dota 2), robotics, autonomous vehicles</p>
+<h3>Exploration-Based Learning</h3>
+<ul>
+<li><strong>Concept:</strong> Agent must explore environment to discover optimal actions</li>
+<li><strong>Methods:</strong> ε-greedy, UCB (Upper Confidence Bound), Thompson Sampling</li>
+<li><strong>Example:</strong> A child learning to ride a bicycle tries different approaches</li>
+</ul>
+<hr />
+<h2>2. Basic RL Setup/Framework</h2>
+<h3>Agent-Environment Interaction</h3>
+<div class="codehilite"><pre><span></span><code>Environment → State → Agent → Action → Environment → Reward
+</code></pre></div>
+
+<p><strong>Components:</strong>
+- <strong>Agent:</strong> The learner/decision maker
+- <strong>Environment:</strong> The world the agent interacts with
+- <strong>State:</strong> Current situation of the environment
+- <strong>Action:</strong> What the agent can do
+- <strong>Reward:</strong> Feedback from environment</p>
+<h3>Episodic Training</h3>
+<ul>
+<li><strong>Definition:</strong> Learning happens in episodes with clear start and end</li>
+<li><strong>Example:</strong> Game levels, robot navigation tasks</li>
+<li><strong>Advantage:</strong> Clear evaluation of performance</li>
+</ul>
+<h3>Real-life Examples</h3>
+<p><strong>Cart Pole:</strong>
+- <strong>State:</strong> Position, velocity, angle, angular velocity
+- <strong>Action:</strong> Move left or right
+- <strong>Reward:</strong> +1 for each step pole stays upright
+- <strong>Application:</strong> Balancing systems, inverted pendulum control</p>
+<p><strong>Atari Game Playing:</strong>
+- <strong>State:</strong> Screen pixels
+- <strong>Action:</strong> Game controls (up, down, left, right, fire)
+- <strong>Reward:</strong> Game score
+- <strong>Application:</strong> Game AI, entertainment systems</p>
+<hr />
+<h2>3. Mathematical Formulation - MDPs</h2>
+<h3>Markov Decision Processes (MDP)</h3>
+<p><strong>Definition:</strong> Mathematical framework for modeling decision-making in stochastic environments</p>
+<p><strong>MDP Tuple: (S, A, P, R, γ)</strong>
+- <strong>S:</strong> Set of states
+- <strong>A:</strong> Set of actions
+- <strong>P:</strong> State transition probability function P(s'|s,a)
+- <strong>R:</strong> Reward function R(s,a,s')
+- <strong>γ:</strong> Discount factor (0 ≤ γ ≤ 1)</p>
+<h3>Markov Property</h3>
+<ul>
+<li><strong>Definition:</strong> Future depends only on current state, not history</li>
+<li><strong>Mathematical:</strong> P(s_{t+1}|s_t, a_t, s_{t-1}, a_{t-1}, ...) = P(s_{t+1}|s_t, a_t)</li>
+<li><strong>Example:</strong> Weather prediction - tomorrow's weather depends only on today's weather</li>
+</ul>
+<h3>Grid World MDP Example</h3>
+<div class="codehilite"><pre><span></span><code><span class="k">[Start] [ ] [ ] [Goal]</span>
+<span class="k">[ ] [Wall] [ ] [ ]</span>
+<span class="k">[ ] [ ] [ ] [ ]</span>
+</code></pre></div>
+
+<ul>
+<li><strong>States:</strong> Grid positions</li>
+<li><strong>Actions:</strong> Up, Down, Left, Right</li>
+<li><strong>Rewards:</strong> +1 for goal, -1 for wall, 0 otherwise</li>
+<li><strong>Application:</strong> Robot navigation, path planning</li>
+</ul>
+<hr />
+<h2>4. Value Functions and Policy</h2>
+<h3>Policy</h3>
+<p><strong>Deterministic Policy:</strong> π(s) = a (always choose same action in state s)
+<strong>Stochastic Policy:</strong> π(a|s) = probability of choosing action a in state s</p>
+<p><strong>Example:</strong> Traffic light control
+- <strong>Deterministic:</strong> Always green for 30 seconds
+- <strong>Stochastic:</strong> Green for 25-35 seconds based on traffic</p>
+<h3>Value Function V(s)</h3>
+<p><strong>Definition:</strong> Expected cumulative reward starting from state s following policy π
+<strong>Formula:</strong> V^π(s) = E[Σ γ^t * r_t | s_0 = s, π]</p>
+<p><strong>Example:</strong> In a maze, V(s) represents how good it is to be at position s</p>
+<h3>Q-value Function Q(s,a)</h3>
+<p><strong>Definition:</strong> Expected cumulative reward taking action a in state s, then following policy π
+<strong>Formula:</strong> Q^π(s,a) = E[Σ γ^t * r_t | s_0 = s, a_0 = a, π]</p>
+<p><strong>Example:</strong> Q(s,a) tells you how good it is to move left from current position</p>
+<h3>Bellman Equations</h3>
+<p><strong>Value Function:</strong> V^π(s) = Σ π(a|s) * Σ P(s'|s,a) * [R(s,a,s') + γV^π(s')]
+<strong>Q-Function:</strong> Q^π(s,a) = Σ P(s'|s,a) * [R(s,a,s') + γ Σ π(a'|s') * Q^π(s',a')]</p>
+<h3>Optimal Policy &amp; Optimal Value Functions</h3>
+<p><strong>Optimal Policy:</strong> π<em>(s) = argmax_a Q</em>(s,a)
+<strong>Optimal Value Function:</strong> V<em>(s) = max_a Q</em>(s,a)</p>
+<hr />
+<h2>5. Solving MDPs using Dynamic Programming</h2>
+<h3>Policy Evaluation</h3>
+<p><strong>Goal:</strong> Compute V^π for given policy π
+<strong>Algorithm:</strong> Iterative application of Bellman equation</p>
+<div class="codehilite"><pre><span></span><code>V_{k+1}(s) = Σ π(a|s) <span class="gs">* Σ P(s&#39;|s,a) *</span> [R(s,a,s&#39;) + γV_k(s&#39;)]
+</code></pre></div>
+
+<h3>Policy Improvement</h3>
+<p><strong>Goal:</strong> Find better policy π' given V^π
+<strong>Formula:</strong> π'(s) = argmax_a Σ P(s'|s,a) * [R(s,a,s') + γV^π(s')]</p>
+<h3>Policy Iteration</h3>
+<ol>
+<li>Initialize random policy π</li>
+<li>Policy Evaluation: Compute V^π</li>
+<li>Policy Improvement: π' = greedy(V^π)</li>
+<li>If π' ≠ π, set π = π' and go to step 2</li>
+<li>Return optimal policy π</li>
+</ol>
+<h3>Value Iteration</h3>
+<p><strong>Goal:</strong> Find optimal value function directly
+<strong>Algorithm:</strong> V_{k+1}(s) = max_a Σ P(s'|s,a) * [R(s,a,s') + γV_k(s')]</p>
+<p><strong>Example:</strong> Finding shortest path in a graph</p>
+<hr />
+<h2>6. Deep Q-Learning</h2>
+<h3>Scalability Issues with DP</h3>
+<ul>
+<li><strong>Problem:</strong> DP requires complete model of environment</li>
+<li><strong>Solution:</strong> Use function approximation (neural networks)</li>
+<li><strong>Real-life Application:</strong> Large state spaces like video games</li>
+</ul>
+<h3>Q-function Approximation</h3>
+<p><strong>Architecture:</strong> Neural network that takes state as input, outputs Q-values for all actions
+<strong>Loss Function:</strong> L = (r + γ max_a' Q(s',a') - Q(s,a))²</p>
+<h3>Experience Replay</h3>
+<p><strong>Concept:</strong> Store experiences (s,a,r,s') in buffer, sample randomly for training
+<strong>Benefits:</strong> Breaks correlation, improves sample efficiency
+<strong>Example:</strong> Learning from past mistakes</p>
+<h3>Target Network</h3>
+<p><strong>Concept:</strong> Separate network for computing target Q-values
+<strong>Purpose:</strong> Stabilize training by reducing moving target problem
+<strong>Update:</strong> Target network updated less frequently</p>
+<h3>Training Loop of DQN</h3>
+<ol>
+<li>Initialize Q-network and target network</li>
+<li>For each episode:</li>
+<li>For each step:<ul>
+<li>Choose action using ε-greedy policy</li>
+<li>Execute action, observe reward and next state</li>
+<li>Store experience in replay buffer</li>
+<li>Sample batch from replay buffer</li>
+<li>Update Q-network using gradient descent</li>
+</ul>
+</li>
+<li>Update target network every N steps</li>
+</ol>
+<h3>Sample Efficiency &amp; Stability Improvements</h3>
+<ul>
+<li><strong>Double DQN:</strong> Reduces overestimation bias</li>
+<li><strong>Dueling DQN:</strong> Separates value and advantage functions</li>
+<li><strong>Prioritized Experience Replay:</strong> Sample important experiences more frequently</li>
+</ul>
+<hr />
+<h2>7. Policy Gradient Methods</h2>
+<h3>Motivation</h3>
+<p><strong>Problem:</strong> Q-learning struggles with continuous action spaces
+<strong>Solution:</strong> Learn policy directly instead of Q-function
+<strong>Advantage:</strong> Can handle continuous actions, better convergence</p>
+<h3>Policy Parameterization</h3>
+<p><strong>Concept:</strong> Represent policy as parameterized function π_θ(a|s)
+<strong>Example:</strong> Neural network with softmax output for discrete actions</p>
+<h3>REINFORCE Algorithm</h3>
+<p><strong>Loss Function:</strong> L(θ) = -E[log π_θ(a|s) * R]
+<strong>Gradient:</strong> ∇_θ L = -E[∇_θ log π_θ(a|s) * R]</p>
+<p><strong>Algorithm:</strong>
+1. Sample trajectory using current policy
+2. Compute returns R_t for each step
+3. Update policy: θ ← θ + α * Σ ∇_θ log π_θ(a_t|s_t) * R_t</p>
+<p><strong>Issues:</strong>
+- <strong>High Variance:</strong> Due to random sampling
+- <strong>Credit Assignment:</strong> Hard to attribute reward to specific actions</p>
+<h3>Policy Gradient with Baseline</h3>
+<p><strong>Baseline:</strong> Subtract baseline from reward to reduce variance
+<strong>Common Baseline:</strong> Value function V(s)
+<strong>Advantage Function:</strong> A(s,a) = Q(s,a) - V(s)</p>
+<hr />
+<h2>8. Actor-Critic Algorithms</h2>
+<h3>Concept</h3>
+<p><strong>Actor:</strong> Policy network (decides actions)
+<strong>Critic:</strong> Value network (evaluates states)
+<strong>Combination:</strong> Uses critic to reduce variance in actor updates</p>
+<h3>Advantage Estimation</h3>
+<p><strong>TD Error:</strong> δ_t = r_t + γV(s_{t+1}) - V(s_t)
+<strong>Advantage:</strong> A(s_t,a_t) ≈ δ_t</p>
+<h3>Algorithmic Flow</h3>
+<ol>
+<li>Actor selects action based on current policy</li>
+<li>Environment returns reward and next state</li>
+<li>Critic computes TD error</li>
+<li>Actor updates using advantage</li>
+<li>Critic updates using TD error</li>
+</ol>
+<p><strong>Benefits:</strong>
+- <strong>Sample Efficient:</strong> Updates every step, not every episode
+- <strong>Lower Variance:</strong> Than pure policy gradient
+- <strong>Better Convergence:</strong> Than Q-learning for continuous actions</p>
+<hr />
+<h2>9. Graph Convolutional Neural Networks</h2>
+<h3>Introduction to Graphs</h3>
+<p><strong>Definition:</strong> Irregular data structure with nodes and edges
+<strong>Components:</strong>
+- <strong>Nodes:</strong> Entities (users, documents, molecules)
+- <strong>Edges:</strong> Relationships between entities
+- <strong>Adjacency Matrix:</strong> A[i,j] = 1 if edge exists between nodes i and j</p>
+<p><strong>Real-life Applications:</strong>
+- Social networks (Facebook friends)
+- Molecular structures (drug discovery)
+- Knowledge graphs (Google Knowledge Graph)</p>
+<h3>Graph Convolutional Networks (GCNs)</h3>
+<p><strong>Concept:</strong> Learn representations of nodes using neighborhood information
+<strong>Types:</strong>
+- <strong>Spectral GCNs:</strong> Based on graph Fourier transform
+- <strong>Spatial GCNs:</strong> Based on neighborhood aggregation</p>
+<h3>Input Representation</h3>
+<p><strong>Adjacency Matrix A:</strong> n×n matrix representing graph structure
+<strong>Node Feature Matrix X:</strong> n×d matrix of node features</p>
+<h3>GCN Architecture and Propagation</h3>
+<p><strong>Layer-wise Propagation Rule:</strong>
+H^{(l+1)} = σ(D̃^(-1/2) Ã D̃^(-1/2) H^{(l)} W^{(l)})</p>
+<p>Where:
+- Ã = A + I (add self-loops)
+- D̃ = degree matrix of Ã
+- H^{(l)} = node features at layer l
+- W^{(l)} = learnable weights</p>
+<h3>Aggregation and Normalization</h3>
+<p><strong>Neighborhood Aggregation:</strong> Combine features from neighboring nodes
+<strong>Self-loops:</strong> Add identity matrix to include node's own features
+<strong>Degree Normalization:</strong> Prevent features from growing with node degree</p>
+<p><strong>Symmetric Normalization:</strong>
+D̃^(-1/2) Ã D̃^(-1/2)</p>
+<h3>GCN Update Rules</h3>
+<p><strong>Basic Rule:</strong> h_i^{(l+1)} = σ(Σ_{j∈N(i)} (1/√(d_i * d_j)) * h_j^{(l)} * W^{(l)})
+<strong>Activation:</strong> ReLU applied after transformation</p>
+<h3>Aggregation Functions</h3>
+<p><strong>SUM Rule:</strong> Direct summation of neighbor features
+<strong>MEAN Rule:</strong> Average over neighbor features
+<strong>Weighted Sum:</strong> Use degree-based weights</p>
+<hr />
+<h2>10. Practice Questions</h2>
+<h3>Subjective Questions (50)</h3>
+<p><strong>Section A: Introduction to RL</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Explain the difference between supervised, unsupervised, and reinforcement learning with examples.
+   <strong>A:</strong> Supervised learning uses labeled data (email classification), unsupervised finds patterns without labels (customer clustering), RL learns through environment interaction (game playing).</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is exploration-based learning and why is it important in RL?
+   <strong>A:</strong> Exploration-based learning involves trying different actions to discover optimal strategies. It's crucial because the agent doesn't know the environment initially and must balance exploration with exploitation.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Describe the agent-environment interaction loop in reinforcement learning.
+   <strong>A:</strong> Environment provides state → Agent selects action → Environment returns reward and new state → Process repeats.</p>
+</li>
+</ol>
+<p><strong>Section B: Basic RL Setup</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Define states, actions, and rewards in the context of RL.
+   <strong>A:</strong> States are environment observations, actions are agent's decisions, rewards are numerical feedback from environment.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain episodic training with an example.
+   <strong>A:</strong> Episodic training has clear start/end points. Example: A robot navigating from start to goal - each navigation attempt is an episode.</p>
+</li>
+<li>
+<p><strong>Q:</strong> How does the Cart Pole environment work? Describe its components.
+   <strong>A:</strong> Cart Pole has 4 states (position, velocity, angle, angular velocity), 2 actions (left/right), and +1 reward for each step the pole stays upright.</p>
+</li>
+</ol>
+<p><strong>Section C: Mathematical Formulation</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What is the Markov Property and why is it important?
+   <strong>A:</strong> Markov Property states that future depends only on current state, not history. It simplifies calculations and enables efficient algorithms.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Define the components of an MDP tuple (S, A, P, R, γ).
+   <strong>A:</strong> S=states, A=actions, P=transition probabilities, R=reward function, γ=discount factor.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the discount factor γ and its purpose.
+   <strong>A:</strong> Discount factor (0≤γ≤1) makes future rewards less valuable than immediate ones, ensuring convergence and modeling time preference.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Create a simple Grid World MDP and solve it step by step.
+    <strong>A:</strong> 2×2 grid with start at (0,0), goal at (1,1), walls at (0,1). Use value iteration to find optimal path.</p>
+</li>
+</ol>
+<p><strong>Section D: Value Functions and Policy</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What is the difference between deterministic and stochastic policies?
+    <strong>A:</strong> Deterministic policies always choose the same action in a state, while stochastic policies assign probabilities to actions.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Derive the Bellman equation for value functions.
+    <strong>A:</strong> V^π(s) = Σ π(a|s) * Σ P(s'|s,a) * [R(s,a,s') + γV^π(s')]</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the relationship between Q-functions and value functions.
+    <strong>A:</strong> V^π(s) = Σ π(a|s) * Q^π(s,a) - value function is expectation of Q-function over policy.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is an optimal policy and how is it related to optimal value functions?
+    <strong>A:</strong> Optimal policy maximizes expected cumulative reward. π<em>(s) = argmax_a Q</em>(s,a).</p>
+</li>
+<li>
+<p><strong>Q:</strong> Prove that greedy policy improvement works.
+    <strong>A:</strong> Show that V^π'(s) ≥ V^π(s) for all s when π' is greedy with respect to V^π.</p>
+</li>
+</ol>
+<p><strong>Section E: Dynamic Programming</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Explain the policy evaluation algorithm step by step.
+    <strong>A:</strong> Iteratively apply Bellman equation until convergence: V_{k+1}(s) = Σ π(a|s) * Σ P(s'|s,a) * [R(s,a,s') + γV_k(s')]</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is policy improvement and how does it work?
+    <strong>A:</strong> Policy improvement finds better policy by being greedy with respect to current value function.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Describe the policy iteration algorithm.
+    <strong>A:</strong> Alternate between policy evaluation and policy improvement until convergence.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain value iteration and its convergence properties.
+    <strong>A:</strong> Value iteration directly computes optimal value function using V_{k+1}(s) = max_a Σ P(s'|s,a) * [R(s,a,s') + γV_k(s')]</p>
+</li>
+<li>
+<p><strong>Q:</strong> Compare policy iteration vs value iteration in terms of efficiency.
+    <strong>A:</strong> Policy iteration often converges in fewer iterations but each iteration is more expensive.</p>
+</li>
+</ol>
+<p><strong>Section F: Deep Q-Learning</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Why do we need function approximation in RL?
+    <strong>A:</strong> For large state spaces, tabular methods become infeasible. Function approximation allows generalization.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the loss function used in Deep Q-Learning.
+    <strong>A:</strong> L = (r + γ max_a' Q(s',a') - Q(s,a))² - squared difference between target and predicted Q-values.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is experience replay and why is it important?
+    <strong>A:</strong> Experience replay stores past experiences and samples them randomly for training, breaking correlations and improving sample efficiency.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the role of target networks in DQN.
+    <strong>A:</strong> Target networks provide stable targets for Q-learning, reducing the moving target problem by updating less frequently.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the ε-greedy exploration strategy?
+    <strong>A:</strong> With probability ε, choose random action; with probability 1-ε, choose best action according to Q-function.</p>
+</li>
+</ol>
+<p><strong>Section G: Policy Gradient Methods</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What is the motivation behind policy gradient methods?
+    <strong>A:</strong> Q-learning struggles with continuous actions and large action spaces. Policy gradients can handle these cases better.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Derive the policy gradient theorem.
+    <strong>A:</strong> ∇_θ J(θ) = E[∇_θ log π_θ(a|s) * Q^π(s,a)]</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the REINFORCE algorithm.
+    <strong>A:</strong> Sample trajectories, compute returns, update policy using gradient ascent on log probability times return.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What are the main issues with vanilla REINFORCE?
+    <strong>A:</strong> High variance due to random sampling, poor credit assignment, sample inefficiency.</p>
+</li>
+<li>
+<p><strong>Q:</strong> How does adding a baseline reduce variance in policy gradients?
+    <strong>A:</strong> Baseline reduces variance without changing expected gradient. Common choice is value function V(s).</p>
+</li>
+</ol>
+<p><strong>Section H: Actor-Critic Methods</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Explain the actor-critic architecture.
+    <strong>A:</strong> Actor (policy network) decides actions, Critic (value network) evaluates states. Critic provides baseline for actor updates.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the advantage function and how is it estimated?
+    <strong>A:</strong> A(s,a) = Q(s,a) - V(s). Estimated using TD error: A(s,a) ≈ r + γV(s') - V(s).</p>
+</li>
+<li>
+<p><strong>Q:</strong> Compare actor-critic with pure policy gradient methods.
+    <strong>A:</strong> Actor-critic is more sample efficient (updates every step vs every episode) and has lower variance.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the TD error in actor-critic methods.
+    <strong>A:</strong> δ = r + γV(s') - V(s) - difference between predicted and actual value.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What are the benefits of actor-critic over Q-learning for continuous actions?
+    <strong>A:</strong> Can handle continuous actions naturally, better convergence properties, more stable training.</p>
+</li>
+</ol>
+<p><strong>Section I: Graph Convolutional Networks</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What are graphs and why are they important in machine learning?
+    <strong>A:</strong> Graphs represent relationships between entities. Important for social networks, molecular structures, knowledge graphs.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the adjacency matrix representation of graphs.
+    <strong>A:</strong> A[i,j] = 1 if edge exists between nodes i and j, 0 otherwise.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the difference between spectral and spatial GCNs?
+    <strong>A:</strong> Spectral GCNs use graph Fourier transform, spatial GCNs use neighborhood aggregation directly.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Derive the GCN propagation rule.
+    <strong>A:</strong> H^{(l+1)} = σ(D̃^(-1/2) Ã D̃^(-1/2) H^{(l)} W^{(l)})</p>
+</li>
+<li>
+<p><strong>Q:</strong> Why do we add self-loops in GCNs?
+    <strong>A:</strong> Self-loops allow nodes to include their own features in aggregation, preventing information loss.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the symmetric normalization in GCNs.
+    <strong>A:</strong> D̃^(-1/2) Ã D̃^(-1/2) prevents features from growing with node degree and ensures stable training.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What are the different aggregation functions in GCNs?
+    <strong>A:</strong> SUM (direct summation), MEAN (average), weighted sum based on node degrees.</p>
+</li>
+<li>
+<p><strong>Q:</strong> How do GCNs handle nodes with different degrees?
+    <strong>A:</strong> Through normalization - divide by square root of degree to prevent high-degree nodes from dominating.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain the concept of neighborhood aggregation in GCNs.
+    <strong>A:</strong> Each node combines features from its neighboring nodes to create new representation.</p>
+</li>
+<li>
+<p><strong>Q:</strong> What are the limitations of GCNs?
+    <strong>A:</strong> Limited to shallow architectures, over-smoothing with many layers, assumes homophily.</p>
+</li>
+</ol>
+<p><strong>Section J: Applications and Problem Solving</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Design an RL system for autonomous vehicle navigation.
+    <strong>A:</strong> States: sensor readings, Actions: steering/acceleration, Rewards: distance to goal, safety penalties.</p>
+</li>
+<li>
+<p><strong>Q:</strong> How would you apply GCNs to social network analysis?
+    <strong>A:</strong> Nodes: users, Edges: friendships, Features: user profiles, Tasks: link prediction, node classification.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Solve a simple MDP using value iteration.
+    <strong>A:</strong> 3-state MDP with given transition probabilities and rewards, iterate until convergence.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Implement ε-greedy exploration for a bandit problem.
+    <strong>A:</strong> Choose random action with probability ε, best action with probability 1-ε, decay ε over time.</p>
+</li>
+<li>
+<p><strong>Q:</strong> Explain how to handle continuous action spaces in policy gradient methods.
+    <strong>A:</strong> Use continuous probability distributions (Gaussian) and reparameterization trick for gradient estimation.</p>
+</li>
+</ol>
+<h3>Multiple Choice Questions (50)</h3>
+<p><strong>Section A: Introduction to RL</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Which learning paradigm learns through trial and error with delayed rewards?
+   a) Supervised Learning
+   b) Unsupervised Learning
+   c) Reinforcement Learning
+   d) Semi-supervised Learning
+   <strong>A:</strong> c) Reinforcement Learning</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the main challenge in exploration-based learning?
+   a) Finding labeled data
+   b) Balancing exploration vs exploitation
+   c) Computing gradients
+   d) Memory management
+   <strong>A:</strong> b) Balancing exploration vs exploitation</p>
+</li>
+<li>
+<p><strong>Q:</strong> In the agent-environment interaction loop, what does the agent receive from the environment?
+   a) Only rewards
+   b) Only states
+   c) States and rewards
+   d) Actions and rewards
+   <strong>A:</strong> c) States and rewards</p>
+</li>
+</ol>
+<p><strong>Section B: Basic RL Setup</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What is a state in reinforcement learning?
+   a) The action taken by the agent
+   b) The reward received from the environment
+   c) The current observation of the environment
+   d) The policy of the agent
+   <strong>A:</strong> c) The current observation of the environment</p>
+</li>
+<li>
+<p><strong>Q:</strong> In episodic training, what defines the end of an episode?
+   a) A fixed number of steps
+   b) A terminal state or goal achievement
+   c) When the agent runs out of energy
+   d) When the environment resets
+   <strong>A:</strong> b) A terminal state or goal achievement</p>
+</li>
+<li>
+<p><strong>Q:</strong> How many actions are available in the Cart Pole environment?
+   a) 1
+   b) 2
+   c) 4
+   d) 8
+   <strong>A:</strong> b) 2</p>
+</li>
+</ol>
+<p><strong>Section C: Mathematical Formulation</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What does the Markov Property state?
+   a) Future depends on entire history
+   b) Future depends only on current state
+   c) Past depends on future
+   d) States are independent
+   <strong>A:</strong> b) Future depends only on current state</p>
+</li>
+<li>
+<p><strong>Q:</strong> In an MDP tuple (S, A, P, R, γ), what does γ represent?
+   a) States
+   b) Actions
+   c) Discount factor
+   d) Reward function
+   <strong>A:</strong> c) Discount factor</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the range of the discount factor γ?
+   a) 0 ≤ γ ≤ 1
+   b) -1 ≤ γ ≤ 1
+   c) 0 ≤ γ ≤ ∞
+   d) -∞ ≤ γ ≤ ∞
+   <strong>A:</strong> a) 0 ≤ γ ≤ 1</p>
+</li>
+<li>
+<p><strong>Q:</strong> What does P(s'|s,a) represent in an MDP?
+    a) Reward function
+    b) State transition probability
+    c) Policy function
+    d) Value function
+    <strong>A:</strong> b) State transition probability</p>
+</li>
+</ol>
+<p><strong>Section D: Value Functions and Policy</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What is a deterministic policy?
+    a) A policy that always chooses random actions
+    b) A policy that always chooses the same action in a given state
+    c) A policy that changes over time
+    d) A policy that depends on rewards
+    <strong>A:</strong> b) A policy that always chooses the same action in a given state</p>
+</li>
+<li>
+<p><strong>Q:</strong> What does V^π(s) represent?
+    a) The value of action a in state s
+    b) The expected cumulative reward starting from state s following policy π
+    c) The probability of taking action a in state s
+    d) The immediate reward in state s
+    <strong>A:</strong> b) The expected cumulative reward starting from state s following policy π</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the relationship between Q^π(s,a) and V^π(s)?
+    a) Q^π(s,a) = V^π(s)
+    b) V^π(s) = max_a Q^π(s,a)
+    c) Q^π(s,a) = V^π(s) + R(s,a)
+    d) V^π(s) = Σ π(a|s) Q^π(s,a)
+    <strong>A:</strong> d) V^π(s) = Σ π(a|s) Q^π(s,a)</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the Bellman equation for value functions?
+    a) V(s) = R(s)
+    b) V(s) = max_a Q(s,a)
+    c) V^π(s) = Σ π(a|s) Σ P(s'|s,a) [R(s,a,s') + γV^π(s')]
+    d) V(s) = γV(s')
+    <strong>A:</strong> c) V^π(s) = Σ π(a|s) Σ P(s'|s,a) [R(s,a,s') + γV^π(s')]</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is an optimal policy?
+    a) A policy that maximizes immediate reward
+    b) A policy that maximizes expected cumulative reward
+    c) A policy that minimizes actions
+    d) A policy that maximizes exploration
+    <strong>A:</strong> b) A policy that maximizes expected cumulative reward</p>
+</li>
+</ol>
+<p><strong>Section E: Dynamic Programming</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What is the goal of policy evaluation?
+    a) To find the optimal policy
+    b) To compute V^π for a given policy π
+    c) To improve the policy
+    d) To find the optimal value function
+    <strong>A:</strong> b) To compute V^π for a given policy π</p>
+</li>
+<li>
+<p><strong>Q:</strong> In policy improvement, how is the new policy chosen?
+    a) Randomly
+    b) Greedy with respect to current value function
+    c) Based on previous policy
+    d) Using a neural network
+    <strong>A:</strong> b) Greedy with respect to current value function</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the main difference between policy iteration and value iteration?
+    a) Policy iteration is faster
+    b) Value iteration doesn't use policies
+    c) Policy iteration alternates between evaluation and improvement
+    d) Value iteration uses neural networks
+    <strong>A:</strong> c) Policy iteration alternates between evaluation and improvement</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the update rule for value iteration?
+    a) V_{k+1}(s) = V_k(s)
+    b) V_{k+1}(s) = max_a Σ P(s'|s,a) [R(s,a,s') + γV_k(s')]
+    c) V_{k+1}(s) = Σ π(a|s) V_k(s)
+    d) V_{k+1}(s) = R(s)
+    <strong>A:</strong> b) V_{k+1}(s) = max_a Σ P(s'|s,a) [R(s,a,s') + γV_k(s')]</p>
+</li>
+<li>
+<p><strong>Q:</strong> When does value iteration converge?
+    a) After one iteration
+    b) When V_{k+1} = V_k for all states
+    c) When the policy is optimal
+    d) Never
+    <strong>A:</strong> b) When V_{k+1} = V_k for all states</p>
+</li>
+</ol>
+<p><strong>Section F: Deep Q-Learning</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Why do we need function approximation in RL?
+    a) To make algorithms faster
+    b) To handle large state spaces
+    c) To reduce memory usage
+    d) To improve exploration
+    <strong>A:</strong> b) To handle large state spaces</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the loss function in Deep Q-Learning?
+    a) L = (Q(s,a) - R)²
+    b) L = (r + γ max_a' Q(s',a') - Q(s,a))²
+    c) L = (V(s) - Q(s,a))²
+    d) L = (π(a|s) - Q(s,a))²
+    <strong>A:</strong> b) L = (r + γ max_a' Q(s',a') - Q(s,a))²</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is experience replay?
+    a) Playing the same game multiple times
+    b) Storing past experiences and sampling them randomly for training
+    c) Repeating the same action
+    d) Using the same neural network multiple times
+    <strong>A:</strong> b) Storing past experiences and sampling them randomly for training</p>
+</li>
+<li>
+<p><strong>Q:</strong> Why do we use target networks in DQN?
+    a) To reduce computation
+    b) To provide stable targets and reduce moving target problem
+    c) To increase exploration
+    d) To store experiences
+    <strong>A:</strong> b) To provide stable targets and reduce moving target problem</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is ε-greedy exploration?
+    a) Always choosing the best action
+    b) Always choosing random actions
+    c) Choosing random action with probability ε, best action with probability 1-ε
+    d) Choosing actions based on their Q-values
+    <strong>A:</strong> c) Choosing random action with probability ε, best action with probability 1-ε</p>
+</li>
+</ol>
+<p><strong>Section G: Policy Gradient Methods</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What is the main advantage of policy gradient methods over Q-learning?
+    a) They are faster
+    b) They can handle continuous action spaces
+    c) They use less memory
+    d) They are easier to implement
+    <strong>A:</strong> b) They can handle continuous action spaces</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the policy gradient theorem?
+    a) ∇_θ J(θ) = E[∇_θ log π_θ(a|s) * Q^π(s,a)]
+    b) ∇_θ J(θ) = E[π_θ(a|s) * R]
+    c) ∇_θ J(θ) = E[V^π(s)]
+    d) ∇_θ J(θ) = E[Q^π(s,a)]
+    <strong>A:</strong> a) ∇_θ J(θ) = E[∇_θ log π_θ(a|s) * Q^π(s,a)]</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the REINFORCE algorithm?
+    a) A Q-learning algorithm
+    b) A policy gradient algorithm that uses episode returns
+    c) A value iteration algorithm
+    d) A dynamic programming algorithm
+    <strong>A:</strong> b) A policy gradient algorithm that uses episode returns</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the main issue with vanilla REINFORCE?
+    a) It's too slow
+    b) High variance in gradient estimates
+    c) It doesn't converge
+    d) It uses too much memory
+    <strong>A:</strong> b) High variance in gradient estimates</p>
+</li>
+<li>
+<p><strong>Q:</strong> How does adding a baseline reduce variance in policy gradients?
+    a) It doesn't change the expected gradient
+    b) It increases the expected gradient
+    c) It changes the policy
+    d) It reduces the number of samples needed
+    <strong>A:</strong> a) It doesn't change the expected gradient</p>
+</li>
+</ol>
+<p><strong>Section H: Actor-Critic Methods</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What are the two components of actor-critic methods?
+    a) Policy network and value network
+    b) Q-network and target network
+    c) Actor network and critic network
+    d) Policy network and Q-network
+    <strong>A:</strong> a) Policy network and value network</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the advantage function?
+    a) A(s,a) = Q(s,a) - V(s)
+    b) A(s,a) = V(s) - Q(s,a)
+    c) A(s,a) = Q(s,a) + V(s)
+    d) A(s,a) = Q(s,a) * V(s)
+    <strong>A:</strong> a) A(s,a) = Q(s,a) - V(s)</p>
+</li>
+<li>
+<p><strong>Q:</strong> How is the advantage function estimated in actor-critic methods?
+    a) Using TD error: A(s,a) ≈ r + γV(s') - V(s)
+    b) Using Q-function: A(s,a) = Q(s,a)
+    c) Using policy: A(s,a) = π(a|s)
+    d) Using reward: A(s,a) = R(s,a)
+    <strong>A:</strong> a) Using TD error: A(s,a) ≈ r + γV(s') - V(s)</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is TD error in actor-critic methods?
+    a) δ = r + γV(s') - V(s)
+    b) δ = r - V(s)
+    c) δ = V(s') - V(s)
+    d) δ = Q(s,a) - V(s)
+    <strong>A:</strong> a) δ = r + γV(s') - V(s)</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the main advantage of actor-critic over pure policy gradient?
+    a) Lower variance
+    b) Higher variance
+    c) More exploration
+    d) Less computation
+    <strong>A:</strong> a) Lower variance</p>
+</li>
+</ol>
+<p><strong>Section I: Graph Convolutional Networks</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> What is a graph in the context of machine learning?
+    a) A plot of data points
+    b) A data structure with nodes and edges
+    c) A neural network architecture
+    d) A mathematical function
+    <strong>A:</strong> b) A data structure with nodes and edges</p>
+</li>
+<li>
+<p><strong>Q:</strong> What does the adjacency matrix represent?
+    a) Node features
+    b) Edge weights
+    c) Connections between nodes
+    d) Node degrees
+    <strong>A:</strong> c) Connections between nodes</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the main idea behind Graph Convolutional Networks?
+    a) To learn node representations using neighborhood information
+    b) To classify graphs
+    c) To predict edge weights
+    d) To find shortest paths
+    <strong>A:</strong> a) To learn node representations using neighborhood information</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the GCN propagation rule?
+    a) H^{(l+1)} = σ(A H^{(l)} W^{(l)})
+    b) H^{(l+1)} = σ(D̃^(-1/2) Ã D̃^(-1/2) H^{(l)} W^{(l)})
+    c) H^{(l+1)} = σ(H^{(l)} W^{(l)})
+    d) H^{(l+1)} = A H^{(l)}
+    <strong>A:</strong> b) H^{(l+1)} = σ(D̃^(-1/2) Ã D̃^(-1/2) H^{(l)} W^{(l)})</p>
+</li>
+<li>
+<p><strong>Q:</strong> Why do we add self-loops in GCNs?
+    a) To increase the number of parameters
+    b) To include node's own features in aggregation
+    c) To make the graph connected
+    d) To reduce computation
+    <strong>A:</strong> b) To include node's own features in aggregation</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is symmetric normalization in GCNs?
+    a) D̃^(-1/2) Ã D̃^(-1/2)
+    b) Ã D̃^(-1)
+    c) D̃^(-1) Ã
+    d) Ã
+    <strong>A:</strong> a) D̃^(-1/2) Ã D̃^(-1/2)</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the purpose of normalization in GCNs?
+    a) To prevent features from growing with node degree
+    b) To increase the number of parameters
+    c) To make training faster
+    d) To reduce memory usage
+    <strong>A:</strong> a) To prevent features from growing with node degree</p>
+</li>
+<li>
+<p><strong>Q:</strong> What are the main aggregation functions in GCNs?
+    a) SUM, MEAN, MAX
+    b) ADD, MULTIPLY, DIVIDE
+    c) CONCAT, SPLIT, MERGE
+    d) NONE, ALL, SOME
+    <strong>A:</strong> a) SUM, MEAN, MAX</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is neighborhood aggregation in GCNs?
+    a) Combining features from neighboring nodes
+    b) Finding the shortest path
+    c) Computing node degrees
+    d) Creating new edges
+    <strong>A:</strong> a) Combining features from neighboring nodes</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is a limitation of GCNs?
+    a) They can only handle small graphs
+    b) They are limited to shallow architectures
+    c) They require labeled data
+    d) They are too slow
+    <strong>A:</strong> b) They are limited to shallow architectures</p>
+</li>
+</ol>
+<p><strong>Section J: Applications and Problem Solving</strong></p>
+<ol>
+<li>
+<p><strong>Q:</strong> Which of the following is NOT a real-life application of RL?
+    a) Game playing (AlphaGo)
+    b) Autonomous vehicles
+    c) Image classification
+    d) Robot control
+    <strong>A:</strong> c) Image classification</p>
+</li>
+<li>
+<p><strong>Q:</strong> What type of data structure would you use to represent a social network?
+    a) Array
+    b) Graph
+    c) Tree
+    d) Stack
+    <strong>A:</strong> b) Graph</p>
+</li>
+<li>
+<p><strong>Q:</strong> In a Grid World MDP, what represents the states?
+    a) Grid positions
+    b) Actions
+    c) Rewards
+    d) Policies
+    <strong>A:</strong> a) Grid positions</p>
+</li>
+<li>
+<p><strong>Q:</strong> What is the main challenge in applying RL to real-world problems?
+    a) Computing power
+    b) Sample efficiency
+    c) Memory usage
+    d) Algorithm complexity
+    <strong>A:</strong> b) Sample efficiency</p>
+</li>
+<li>
+<p><strong>Q:</strong> Which algorithm would you use for a problem with continuous action spaces?
+    a) Q-learning
+    b) Policy gradient
+    c) Value iteration
+    d) Dynamic programming
+    <strong>A:</strong> b) Policy gradient</p>
+</li>
+</ol>
+<hr />
+<h2>Study Tips for Maximum Marks</h2>
+<h3>1. Understanding Concepts</h3>
+<ul>
+<li><strong>Focus on intuition:</strong> Don't just memorize formulas, understand why they work</li>
+<li><strong>Draw diagrams:</strong> Visualize agent-environment interactions, MDPs, and GCNs</li>
+<li><strong>Use examples:</strong> Apply concepts to real-world scenarios</li>
+</ul>
+<h3>2. Mathematical Foundation</h3>
+<ul>
+<li><strong>Practice derivations:</strong> Be able to derive Bellman equations, policy gradient theorem</li>
+<li><strong>Understand notation:</strong> Know what each symbol represents</li>
+<li><strong>Work through examples:</strong> Solve simple MDPs step by step</li>
+</ul>
+<h3>3. Algorithm Implementation</h3>
+<ul>
+<li><strong>Pseudocode:</strong> Be able to write pseudocode for key algorithms</li>
+<li><strong>Step-by-step execution:</strong> Trace through algorithms with simple examples</li>
+<li><strong>Compare algorithms:</strong> Understand trade-offs between different methods</li>
+</ul>
+<h3>4. Problem Solving Strategy</h3>
+<ul>
+<li><strong>Identify the problem type:</strong> MDP, policy gradient, GCN, etc.</li>
+<li><strong>Choose appropriate method:</strong> Know when to use each algorithm</li>
+<li><strong>Check assumptions:</strong> Verify if problem meets algorithm requirements</li>
+</ul>
+<h3>5. Practice Questions</h3>
+<ul>
+<li><strong>Work through all questions:</strong> Both subjective and multiple choice</li>
+<li><strong>Time yourself:</strong> Practice under exam conditions</li>
+<li><strong>Review mistakes:</strong> Understand why you got questions wrong</li>
+</ul>
+<h3>6. Key Formulas to Memorize</h3>
+<ul>
+<li>Bellman equations for value and Q-functions</li>
+<li>Policy gradient theorem</li>
+<li>GCN propagation rule</li>
+<li>MDP tuple components</li>
+<li>Advantage function definition</li>
+</ul>
+<h3>7. Common Pitfalls to Avoid</h3>
+<ul>
+<li>Confusing value functions with Q-functions</li>
+<li>Forgetting discount factor in calculations</li>
+<li>Not considering exploration vs exploitation</li>
+<li>Ignoring normalization in GCNs</li>
+<li>Mixing up policy evaluation and policy improvement</li>
+</ul>
+<hr />
+<h2>Real-Life Applications Summary</h2>
+<h3>Reinforcement Learning</h3>
+<ul>
+<li><strong>Game Playing:</strong> AlphaGo, Dota 2, Atari games</li>
+<li><strong>Robotics:</strong> Autonomous navigation, manipulation</li>
+<li><strong>Autonomous Vehicles:</strong> Self-driving cars, drones</li>
+<li><strong>Recommendation Systems:</strong> Netflix, YouTube</li>
+<li><strong>Trading:</strong> Algorithmic trading strategies</li>
+</ul>
+<h3>Graph Convolutional Networks</h3>
+<ul>
+<li><strong>Social Networks:</strong> Facebook friend recommendations</li>
+<li><strong>Drug Discovery:</strong> Molecular property prediction</li>
+<li><strong>Knowledge Graphs:</strong> Google Knowledge Graph</li>
+<li><strong>Computer Vision:</strong> Scene graphs, object relationships</li>
+<li><strong>Natural Language Processing:</strong> Dependency parsing</li>
+</ul>
+<hr />
+<p><strong>Good luck with your exam! Remember to practice regularly and understand the underlying concepts rather than just memorizing formulas.</strong> </p>
+    </body>
+    </html>
+    

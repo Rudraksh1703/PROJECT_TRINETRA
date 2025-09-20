@@ -1,0 +1,100 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables & API Keys
+.env
+*.env
+GEMINI_API_KEY.env
+WOLFRAM_API_KEY.env
+api_keys/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database & Cache
+*.db
+*.sqlite
+*.sqlite3
+faiss_index/
+*.pkl
+
+# Generated Reports & Performance Data
+AI_Report/
+Performance_Reports/
+Trinetra_Daily_Learning_Report/
+performance_graph*.png
+performance_report*.txt
+*performance_graph*.png
+*performance_report*.txt
+
+# Temporary Files
+temp_*.pdf
+temp_*.txt
+temp_*.*
+
+# Model Files (large files)
+*.h5
+*.model
+*.bin
+
+# Data Files (if large)
+*.pdf
+# Uncomment if you want to exclude all PDFs, or be more specific
+# chapter*.pdf
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+.coverage
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
